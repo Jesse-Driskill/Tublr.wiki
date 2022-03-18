@@ -22,4 +22,4 @@
 
 
 
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README (0.5 days)

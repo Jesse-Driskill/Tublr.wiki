@@ -1,0 +1,20 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `PostIndex`
+    + `PostIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `PostIndex`
+    + `PostIndexItem`
++ `/posts/new`
+  + `PostForm`
++ `/posts/:PostId`
+  + `PostShow`
++ `/post/:postId/edit`
+  + `PostForm`

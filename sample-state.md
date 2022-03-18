@@ -1,0 +1,58 @@
+```js
+{
+  entities: {
+    posts: {
+      1: {
+        id: 1,
+        title: 'hi',
+        body: "bluebirds like blueberries",
+        userId: 11,
+      },
+      2: {
+        id: 2,
+        body: "bluebirds also like blue potatoes",
+        userId: 25,
+      },
+      3: {
+        id: 3,
+        body: "bluebirds are more like fruit",
+        userId: 11,
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",       
+      },
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    },
+    likes: {
+        1: {
+           id: 1, 
+           userId: 2,
+           postId: 1
+        }
+    },
+    comments: {
+           1: {
+           id: 1,
+           userId: 2,
+           postId: 1
+
+           }
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    postForm: ["Post body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}

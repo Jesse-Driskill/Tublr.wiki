@@ -29,10 +29,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+`has_many likes`
-+`has_many reposts`
-+`has_many comments`
-+`belongs_to user`
++ `has_many likes`
++ `has_many reposts`
++ `has_many comments`
++ `belongs_to user`
 
 ## `comments`
 
@@ -45,10 +45,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+`has_many likes`
-+`has_many replies`
-+`belongs_to user`
-+`belongs_to post`
++ `has_many likes`
++ `has_many replies`
++ `belongs_to user`
++ `belongs_to post`
 
 
 ## `reposts`
@@ -62,7 +62,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+`has_many likes`
-+`has_many comments`
-+`belongs_to user`
-+`belongs_to post`
++ `has_many likes`
++ `has_many comments`
++ `belongs_to user`
++ `belongs_to post`

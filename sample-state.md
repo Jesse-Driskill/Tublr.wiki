@@ -5,17 +5,19 @@
       1: {
         id: 1,
         title: 'hi',
-        body: "bluebirds like blueberries",
+        body: "how do I use the button",
         userId: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        title: "sup",
+        body: "sup",
         userId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+        title: "Shower thought",
+        body: "I've never seen a pencil sharpener launch itself into space before",
         userId: 11,
       }
     },
@@ -40,6 +42,7 @@
     comments: {
            1: {
            id: 1,
+           body: "Nice",
            userId: 2,
            postId: 1
 

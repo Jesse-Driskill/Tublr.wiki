@@ -9,16 +9,14 @@
   + Users can change the font of the text within their posts
   + Users can include images in their post
 
-### 4. Reactions (1 day)
-  + Users can like posts
-  + Users can repost posts
-  + Users can comment on posts
+### 4. Feed (1 day)
+  + Users are shown the most popular posts of the day on the homepage
 
-### 5. Search (1 day)
-  + Users can search for posts by hashtag
-
-### 6. Interaction (1 day)
+### 5. Follows (1 day)
   + Users can follow each other
+
+### 6. Likes (1 day)
+  + Users can like posts, reposts, and comments
 
 
 

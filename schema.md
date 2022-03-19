@@ -51,18 +51,15 @@
 + `belongs_to post`
 
 
-## `reposts`
+## `likes`
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `user_id`         | integer   | not null, primary key     |
-| `post_id`         | integer   | not null, primary key     |
-| `body`            | string    | not null                  |         
+| `post_id`         | integer   | not null, primary key     |      
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `has_many likes`
-+ `has_many comments`
 + `belongs_to user`
 + `belongs_to post`

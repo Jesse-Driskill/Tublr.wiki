@@ -24,12 +24,12 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "HeyWhatsUpGuysItsScarceHere",       
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "ThereAreSpidersUnderMySkin",
+        imgUrl: "https://i.natgeofe.com/n/76aea853-00cf-41f4-a618-3a1b0ff2afb4/spiders_07_3x4.jpg"
       }
     },
     likes: {

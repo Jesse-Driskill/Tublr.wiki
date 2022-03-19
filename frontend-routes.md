@@ -14,7 +14,7 @@
     + `PostIndexItem`
 + `/posts/new`
   + `PostForm`
-+ `/posts/:PostId`
++ `/posts/:postId`
   + `PostShow`
 + `/post/:postId/edit`
   + `PostForm`
